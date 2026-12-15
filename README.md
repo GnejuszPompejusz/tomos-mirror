@@ -1,4 +1,4 @@
-![Banner](fdroid\metadata\dev.gnejusz.tomos\en-US\images\featureGraphic.png)
+![Banner](fdroid/metadata/dev.gnejusz.tomos/en-US/images/featureGraphic.png)
 
  **tomos – Build Workflows**
 
