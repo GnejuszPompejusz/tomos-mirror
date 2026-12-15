@@ -1,3 +1,5 @@
+![Banner](fdroid\metadata\dev.gnejusz.tomos\en-US\images\featureGraphic.png)
+
  **tomos – Build Workflows**
 
 This repository contains GitHub Actions workflows used to build the **Tomos** application from its main GitLab repository.
